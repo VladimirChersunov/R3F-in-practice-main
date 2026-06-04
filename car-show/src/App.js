@@ -16,7 +16,6 @@ import "./style.css";
 import { Boxes } from "./Boxes";
 import { Car } from "./Car";
 import { Ground } from "./Ground";
-import { FloatingGrid } from "./FloatingGrid";
 import { Rings } from "./Rings";
 
 function Exposure({ value }) {
@@ -69,7 +68,6 @@ function CarShow() {
         shadow-bias={-0.0001}
       />
       <Ground />
-      <FloatingGrid />
       <Boxes />
       <Rings />
 
